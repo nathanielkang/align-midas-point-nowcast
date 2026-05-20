@@ -1,0 +1,18 @@
+{
+  "tune_window": "2010-01-01..2019-12-01",
+  "selection_rule": "minimum tune-window RMSE among searched variants",
+  "targets": {
+    "TARGET_A": {
+      "variant": "align_elastic",
+      "alpha": 0.01,
+      "l1_ratio": 0.5,
+      "blend_w": 0.0,
+      "n_reservoir": 120
+    },
+    "TARGET_B": {
+      "variant": "align_mfesn",
+      "blend_w": 0.0,
+      "n_reservoir": 80
+    }
+  }
+}

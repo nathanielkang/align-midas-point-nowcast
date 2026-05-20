@@ -1,0 +1,50 @@
+# Experimental outputs (reproduce locally; not shipped)
+results/
+outputs/
+config/align_midas_best.json
+config/vamcp.yaml
+
+# Processed FRED panels and raw downloads (fetch locally; see data/README.md)
+data/*.csv
+data/*.parquet
+data/raw/
+!data/README.md
+
+# Manuscript figure pipeline (not part of code supplement)
+figures/
+scripts/generate_figures.py
+scripts/export_figure_data.py
+scripts/export_interval_tracks.py
+scripts/export_conceptual_figures.py
+scripts/export_point_leaderboard.py
+scripts/plot_point_leaderboard_em.py
+scripts/make_figure_placeholders_em.py
+scripts/audit_manuscript_tables.py
+scripts/diag_winkler_modes.py
+scripts/run_winkler_fusion_grid.py
+scripts/probe_cpi_fast.py
+scripts/probe_ip_fast.py
+scripts/probe_cpi_mfesn_n.py
+
+# Secrets and local-only config
+.env
+.env.*
+**/secrets*
+**/preregistration.yaml
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
